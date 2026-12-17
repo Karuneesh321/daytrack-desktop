@@ -1,0 +1,32 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-electron/
+release/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and user data
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Development launcher
+DayTrackLauncher.vbs
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
