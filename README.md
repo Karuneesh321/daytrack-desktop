@@ -1,10 +1,32 @@
-
-
 \# DayTrack
 
 
 
-A Windows desktop productivity and task management application built using Electron, React, TypeScript and SQLite.
+\### Your day. Your tasks. Your progress.
+
+
+
+\*\*DayTrack\*\* is a Windows desktop productivity application designed to help you organize daily tasks, manage schedules, track progress, and build consistency.
+
+
+
+Built with \*\*Electron, React, TypeScript, and SQLite\*\*, DayTrack focuses on a clean desktop experience with local data storage and practical task management features.
+
+
+
+\---
+
+
+
+\## Overview
+
+
+
+DayTrack helps you stay organized by bringing your daily tasks, progress tracking, and activity history into one place.
+
+
+
+Instead of simply maintaining a checklist, DayTrack lets you monitor how much work you've completed, carry unfinished tasks into the next day, and review your productivity over time.
 
 
 
@@ -12,137 +34,117 @@ A Windows desktop productivity and task management application built using Elect
 
 
 
-\- Create and organize tasks
+\- \*\*Task Management\*\* — Create, organize, update, and delete tasks.
 
-\- Schedule tasks by date and time
+\- \*\*Task Scheduling\*\* — Assign dates and times to individual tasks.
 
-\- Categorize tasks
+\- \*\*Progress Tracking\*\* — Track task completion with individual progress percentages.
 
-\- Track individual task progress
+\- \*\*Daily Dashboard\*\* — Get an overview of your daily tasks and progress.
 
-\- Daily and weekly progress dashboard
+\- \*\*Weekly Analytics\*\* — Monitor weekly productivity and task completion.
 
-\- Automatic carry-forward of unfinished tasks
+\- \*\*Automatic Task Carry-Forward\*\* — Move unfinished tasks to the current day automatically.
 
-\- Activity history and date filtering
+\- \*\*Activity History\*\* — Review task creation, updates, deletions, and carry-forward activity.
 
-\- Soft deletion with history retention
+\- \*\*Local Data Persistence\*\* — Store your tasks locally using SQLite.
 
-\- Local SQLite database persistence
-
-\- Windows desktop interface
+\- \*\*Soft Deletion\*\* — Keep activity records even after deleting tasks.
 
 
 
-\## Tech Stack
+\## Technology Stack
 
 
 
-\- Electron
+| Technology | Purpose |
 
-\- React
+|---|---|
 
-\- TypeScript
+| Electron | Windows desktop application |
 
-\- SQLite (sql.js)
+| React | User interface |
 
-\- Vite
+| TypeScript | Type-safe development |
 
-\- Lucide React
+| Vite | Development and build tooling |
 
+| SQLite (sql.js) | Local database |
 
-
-\## Installation
-
-
-
-Clone the repository:
+| Lucide React | Interface icons |
 
 
 
-```bash
+\## Application Structure
 
-git clone https://github.com/Karuneesh321/daytrack-desktop.git
 
-cd daytrack-desktop
+
+```text
+
+DayTrack/
+
+│
+
+├── electron/
+
+│   ├── database/
+
+│   │   └── database.ts
+
+│   ├── services/
+
+│   │   └── task.service.ts
+
+│   ├── main.ts
+
+│   └── preload.ts
+
+│
+
+├── public/
+
+│
+
+├── src/
+
+│   ├── assets/
+
+│   ├── App.tsx
+
+│   ├── App.css
+
+│   ├── index.css
+
+│   └── main.tsx
+
+│
+
+├── electron-builder.json5
+
+├── package.json
+
+├── package-lock.json
+
+├── tsconfig.json
+
+└── vite.config.ts
 
 ```
 
 
 
-Install dependencies:
+\## Getting Started
 
 
 
-```bash
-
-npm install
-
-```
+\### Prerequisites
 
 
 
-Start the development application:
+Make sure you have installed:
 
 
 
-```bash
-
-npm run dev
-
-```
-
-
-
-\## Local Database
-
-
-
-DayTrack stores task information locally using SQLite.
-
-
-
-Windows database location:
-
-
-
-`%APPDATA%/daytrack/database/daytrack.db`
-
-
-
-Personal database files are excluded from Git.
-
-
-
-\## Project Status
-
-
-
-Under active development.
-
-
-
-\## Future Improvements
-
-
-
-\- Windows installer
-
-\- Desktop notifications and reminders
-
-\- Backup and restore
-
-\- Improved task analytics
-
-\- Enhanced task history
-
-
-
-\## License
-
-
-
-MIT
-
-
+\- \[Node.js](https://
 
